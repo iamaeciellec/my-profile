@@ -1,0 +1,5 @@
+run: >-
+  flutter build web --release
+  --base-href "/${{ github.event.repository.name }}/"
+  --dart-define=OMDB_KEY=${{ secrets.OMDB_KEY }}
+  --dart-define=CMS_URL=${{ vars.CMS_URL }}
